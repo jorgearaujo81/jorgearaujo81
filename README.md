@@ -1,15 +1,16 @@
 # 👋 Hello, world! I’m **Jorge Alexandre** ♈
 
-🎬 Movie geek (James Bond, Sherlock Holmes & Ethan Hunt) | 🧑‍💻 **Computer Scientist (B.Sc.)** | 🕵️‍♂️ Junior QA Engineer
+🎬 Movie geek (James Bond, Sherlock Holmes & Ethan Hunt) | 🧑‍💻 **Computer Scientist (B.Sc.)** | 🕵️‍♂️ QA Engineer, MSc student and Professor
 
 ---
 
 ## 🌟 About Me
 
 - 🎓 **Computer Scientist,** graduated from [CESAR School](https://www.cesar.school) — my TCC explored game‑based learning for quantum computing
-- 🧑‍🔬 **Researcher** at **Quantum CESAR**
-- 👷 **Junior Quality Assurance Engineer** at [C.E.S.A.R](https://www.cesar.org.br/)
-- 🌱 Currently diving into **C#**, **Selenium**, and advanced test‑automation practices
+- 🧑‍🔬 **MSc student and researcher** at **QUANTUM CESAR**
+- 👨‍🏫 **Professor** at [CESAR School](https://www.cesar.school), teaching Database Modeling and Design and Mathematics for Computing
+- 👷 **Quality Assurance Engineer** at [C.E.S.A.R](https://www.cesar.org.br/)
+- 🌱 Currently diving into **Playwright**, **TypeScript**, and advanced test‑automation practices
 - 🌍 Based in Recife, Brazil — always eager to collaborate with devs worldwide
 - 🗣️ Languages: Portuguese (native) & English (learning)
 - 😉 Pronouns: **he / him**
